@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<body style="background-color: #181818; font-family: Comic Sans MS;" >
+        <title>My interests!</title>
+        <style>
+            body {
+                background-color: #181818;
+                font-family: Comic Sans MS;
+            }
+            @font-face { font-family: Thock; src: url('Thock.TTF'); }
+            @font-face { font-family: Dark; src: url('Dark.TTF'); }
+            @font-face { font-family: lucida; src: url('lucida.TTF'); }
+            @font-face { font-family: bold; src: url('bold.TTF'); }
+            h1 {
+                font-family: Dark;
+            }
+            #splash {
+                /* FULLSCREEN */
+                position: fixed; top: 0; left: 0; z-index: 999;
+                width: 100vw; height: 100vh;
+                /* CENTER */
+                display: flex; align-items: center; justify-content: center;
+                /* COSMETICS */
+                font-size: 24px; color: #6D7F57; background: #181818;
+            }
+            /* HIDE SPLASH SCREEN*/
+            #splash.hide {
+                opacity: 0; visibility: hidden;
+                transition: all 1s;
+            }
+            .wrapper {
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+                gap: 10px;
+            }
+            .child {
+                box-sizing: border-box;
+            }
+        </style>
+        <script>
+            function start() {
+                // GET SPLASH SCREEN
+                let splash = document.getElementById("splash");
+                // PLAY BGM
+                splash.addEventListener("transitionend", () => {
+                    document.getElementById("bgm").play();
+                    splash.remove();
+                });
+                // HIDE SPLASH SCREEN
+                splash.classList.add("hide");
+            }
+        </script>
+    </head>
+    <body>
+        <div id="splash" onclick="start()">
+            &#127929; Welcome!ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
+        </div>
+        <!--BGM -->
+        <audio id="bgm" src="Femmes.mp3" loop></audio>
+
+
+
+        
+        <h1 align="center" style="font-family: lucida; color: #6D7F57; font-size: 60px;"><i>(๑ᵔ⤙ᵔ๑)</i></h1>
+        <p style="font-family: 'bold'; color:#6D7F57;">welcome!! this is for all my interests :D if you have any in common with me id be more than happy to talk about them (if i remember them lol)</p>
+        <div class="wrapper">
+            <div class="child" style="border: 5px solid #6D7F57; padding: 10px; width: 250px; height: 1100px; background-color: #181818;">
+                <h2 style="font-family: bold; color:#6D7F57;">Shows ive watched!:</h2>
+                <ul style="font-family: lucida; color:#6D7F57;">
+                    <li>One piece</li>
+                    <li>My Hero Academia</li>
+                    <li>Welcome to Demon School iruma kun!</li>
+                    <li>apothecary diaries</li>
+                    <li>Hunter X Hunter</li>
+                    <li>Pokemon XY and XYZ</li>
+                    <li>Saiki K</li>
+                    <li>Mob Psycho 100</li>
+                    <li>Danganrompa V1</li>
+                    <li>The Promised Neverland</li>
+                    <li>Cells at work!</li>
+                    <li>Death note</li>
+                    <li>Ouran Host Club</li>
+                    <li>Sk8 the infinity</li>
+                    <li>yuri on ice</li>
+                    <li>your lie in april</li>
+                    <li>ace attorney</li>
+                    <li>SPY X FAMILY</li>
+                    <li>love stage!</li>
+                    <li>Squid Game</li>
+                    <li>regular show</li>
+                    <li>adventure time</li>
+                    <li>OK KO</li>
+                    <li>steven universe</li>
+                    <li>hazbin hotel...</li>
+                    <li>helluva boss</li>
+                    <li>south park</li>
+                    <li>the truman show</li>
+                    <li>dude wheres my car?</li>
+                    <li>BASEketball</li>
+                    <li>the breakfast club</li>
+                    <li>good burger</li>
+                    <li>superbad</li>
+                    <li>21 jump street</li>
+                    <li>Dr Stone</li>
+                    <li>invincible</li>
+                    <li>Go for it, Nakamura!</li>
+                    <li> Jujustu kaisen</li>
+                </ul>
+            </div>
+
+
+
+
+            
+            <img src="https://media1.tenor.com/m/u0INc77fl3IAAAAC/god-usopp.gif" alt="god usopp" style="width:480px; height:280px; float: right; margin-top: 1100px;">
+            <img src="https://i.pinimg.com/originals/37/4b/1e/374b1e473bdee90434e44cb8437a3302.jpg" alt="bordertopleft" style="width:400px; height:150px; position:absolute; top: 0px; left: 35px;">
+            <img src="https://i.pinimg.com/originals/6a/ea/1c/6aea1cf2d25fff831388239cd8d616ea.gif" alt="bordertopright" style="width:300px; height:150px; position:absolute; top: 0px; right: 100px;">
+            <div class="child" style="border: 5px solid #6D7F57; padding: 10px; width: 250px; height: 1020px; background-color: #181818; float: right; margin-bottom: 2000px; position: relative; top: 0px;">
+                <h2 style="font-family: bold; color:#6D7F57;">music i like!!:</h2>
+                <ul style="font-family: lucida; color:#6D7F57;">
+                    <li>radiohead</li>
+                    <li>mitski</li>
+                    <li>Jeff buckley</li>
+                    <li>depeche mode</li>
+                    <li>the smiths</li>
+                    <li>arctic monkeys</li>
+                    <li>the cure</li>
+                    <li>the offspring</li>
+                    <li>Green day</li>
+                    <li>Weezer</li>
+                    <li>Nirvana</li>
+                    <li>weird al yankovic</li>
+                    <li>system of a down</li>
+                    <li>Gustavo cerati</li>
+                    <li>queen</li>
+                    <li>the beatles</li>
+                    <li>pink floyd</li>
+                    <li>will wood</li>
+                    <li>malice mizer</li>
+                    <li>eliott smith</li>
+                    <li>laufey</li>
+                    <li>korn</li>
+                    <li>slipknot</li>
+                    <li>insane clown posse</li>
+                    <li>kikuo</li>
+                    <li>kikuo hana</li>
+                    <li>faye webster</li>
+                    <li>deftones</li>
+                    <li>fiona apple</li>
+                    <li>bjork</li>
+                    <li>the cardigans</li>
+                    <li>tyler the creator</li>
+                    <li>MASS OF THE FERMENTING DREGS</li>
+                    <li>alex G</li>
+                    <li>Macdemarco</li>
+                    <li>the front bottoms</li>
+                    <li>modern baseball</li>
+                </ul>
+            </div>
+            
+            <div class="child" style="border: 5px solid #6D7F57; padding: 10px; width: 250px; height: 870px; background-color: #181818; float: right; margin-bottom: 2000px; position: relative; top: 0px;">
+                <h2 style="font-family: bold; color:#6D7F57;">games ive played!!:</h2>
+                <ul style="font-family: lucida; color:#6D7F57;">
+                    <li>Deltarune ch 1 to 3 (im in the middle of 4 but idc abt spoilers)</li>
+                    <li>Undertale</li>
+                    <li>ace attorney:
+                        Phoenix wright:Ace attorney
+                        Justice for all
+                        Trials and tribulations
+                        Apollo justice
+                    </li>
+                    <li>cookie run but i havent played in a while</li>
+                    <li>tomodachi life YES i plan to get the new game</li>
+                    <li>south park stick of truth</li>
+                    <h3 style="font-family: bold; color:#6D7F57;"> games im in the middle of playing but will never finish</h3>
+                    <li>Sally face</li>
+                    <li>persona 5 royal</li>
+                    <li>cult of the lamb</li>
+                    <li>one piece odyssey</li>
+                    <li>Miles edgeworth investigations</li>
+                    <li>Ace attorney chronicles</li>
+                </ul>
+            </div>
+        </div>
+
+
+
+
+
+
+
+        <img src="https://media1.tenor.com/m/UMDea42GPwsAAAAd/sir-pentious-hazbin-hotel.gif" alt="sir pentious" style="width:450px; height:300px; position:absolute; top: 50px; left: 270px; margin-top: 425px;">
+        <a href="https://www.youtube.com/watch?v=MHJxTcI4jzg"><img src="https://pngimg.com/d/buttons_PNG152.png" alt="button" style="width:250px; height:250px; position:absolute; top: 350px; right: 10px; margin-top: 725px;"></a>
+        <p style="position:absolute; top: 1305px; right: 70px; color: #6D7F57; font-family: bold;">secret button shhhh!!</p>
+        <img src="https://clipground.com/images/transparent-rainbow-clipart.png" alt="rainbow" style="width:500px; height:200px; position:absolute; top: 50px; right: 517px; margin-top: 725px;">
+        <a href="https://youtu.be/852YwZSIm7U?si=xhKWtwMprjAt9Jcb"><img src="C:\Users\romin\OneDrive\Pictures\Screenshots\Screenshot 2026-02-13 124655.png" alt="caterpillar uh imitation test?" style="width:470px; height:300px; position:absolute; top: 570px; right: 520px; margin-top: 425px;"></a>
+        <img src="https://pngimg.com/uploads/goldfish/goldfish_PNG86.png" alt="goldfish" style="width:150px; height:150px; position:absolute; top: 50px; right: 750px; margin-top: 780px;">
+        <img src="C:\Users\romin\Downloads\trans bob.png" alt="spongebob" style="width:100px; height:100px; position:fixed; top: 100px; right: 10px; margin-top: 425px;">
+
+
+
+        
+        <script>
+
+
+        </script>
+
+
+
+
+
+
+
+
+        
+    </body>
+</html>
